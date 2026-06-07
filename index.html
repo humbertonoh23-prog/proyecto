@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Pagina principal</title>
+
+	<style>
+		body{
+			font-family: 'Segoe UI', Arial;
+			margin: 0;
+		}
+
+		/* PORTADA PRO */
+		.portada{
+			position: relative;
+			height: 100vh;
+			background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+			            url("imagen/portada.jpg") no-repeat center center/cover;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+			color: white;
+			text-align: center;
+			animation: aparecer 1.5s ease-in-out;
+		}
+
+		@keyframes aparecer{
+			from{
+				opacity: 0;
+				transform: translateY(30px);
+			}
+			to{
+				opacity: 1;
+				transform: translateY(0);
+			}
+		}
+
+		.logo{
+			width: 500px;
+			margin-bottom: 20px;
+			border-radius: 50%;
+			box-shadow: 0 0 20px rgba(255,255,255,0.5);
+		}
+
+		.portada h1{
+			font-size: 65px;
+			margin: 10px 0;
+			letter-spacing: 2px;
+		}
+
+		.portada p{
+			font-size: 22px;
+			margin-bottom: 25px;
+			color: #ddd;
+		}
+
+		.boton{
+			background: #ff4d6d;
+			color: white;
+			padding: 12px 25px;
+			text-decoration: none;
+			border-radius: 25px;
+			font-size: 18px;
+			transition: 0.3s;
+		}
+
+		.boton:hover{
+			background: #ff1e4d;
+			transform: scale(1.05);
+		}
+
+		/* MENÚ */
+		nav ul{
+			background: #111;
+			margin: 0;
+			padding: 0;
+			list-style: none;
+			display: flex;
+			justify-content: center;
+		}
+
+		nav ul li a{
+			display: block;
+			padding: 15px 20px;
+			color: white;
+			text-decoration: none;
+		}
+
+		nav ul li a:hover{
+			background: #444;
+		}
+
+		/* CONTENIDO */
+		.contenido{
+			padding: 20px;
+			text-align: center;
+		}
+
+		.producto img{
+			width: 200px;
+			border-radius: 10px;
+		}
+
+		.precio{
+			color: green;
+			font-weight: bold;
+		}
+	</style>
+</head>
+
+<body>
+
+	<!-- PORTADA -->
+	<div class="portada">
+
+		<img src="imagen/FOTO12.png" class="logo" alt="GMAS Rose Beauty">
+
+		<h1>GMAS Rose Beauty</h1>
+		<p>Elegancia, belleza y calidad en cada producto</p>
+
+		<a href="menu.html" class="boton">ingresar</a>
+
+	
